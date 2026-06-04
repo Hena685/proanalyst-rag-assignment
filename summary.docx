@@ -1,0 +1,40 @@
+Project: Upwork API Support Bot using Retrieval-Augmented Generation (RAG)
+
+Objective:
+Build a chatbot capable of answering questions from Upwork API documentation using a Retrieval-Augmented Generation pipeline.
+
+Architecture:
+
+1. PDF Documentation Ingestion
+2. Text Chunking (500 characters, 50 overlap)
+3. Embedding Generation using all-MiniLM-L6-v2
+4. FAISS Vector Database Storage
+5. Semantic Retrieval of Top 3 Relevant Chunks
+6. Llama 3.1 (DeepInfra API) for Response Generation
+7. Streamlit Frontend for User Interaction
+
+Challenges:
+
+* Selecting an appropriate chunk size.
+* Maintaining context across chunk boundaries.
+* Preventing hallucinations.
+* Managing API latency.
+
+AI Assistance:
+ChatGPT was used for guidance on:
+
+* LangChain implementation
+* FAISS integration
+* Prompt engineering
+* Streamlit interface development
+
+Why This Approach:
+RAG enables accurate, document-grounded responses while reducing hallucinations. FAISS provides efficient similarity search and all-MiniLM-L6-v2 offers lightweight but effective embeddings.
+
+Future Improvements:
+
+* Conversation memory
+* Source highlighting
+* Multi-document support
+* Reranking models
+* Hybrid search (BM25 + Vector Search)

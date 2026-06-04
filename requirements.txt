@@ -1,0 +1,9 @@
+streamlit
+requests
+python-dotenv
+pypdf
+sentence-transformers
+faiss-cpu
+langchain-community
+langchain-text-splitters
+torch
